@@ -1,0 +1,34 @@
+{
+  "slug": "e2e-1796984533161",
+  "title": "端到端“测试”",
+  "requirementKey": "E2E",
+  "groups": [
+    {
+      "key": "g",
+      "title": "组",
+      "risk": "crit",
+      "items": [
+        {
+          "key": "login",
+          "title": "标题 login",
+          "fields": [
+            {
+              "label": "动作",
+              "text": "登录"
+            }
+          ]
+        },
+        {
+          "key": "logout",
+          "title": "标题 logout",
+          "fields": [
+            {
+              "label": "动作",
+              "text": "退出"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
