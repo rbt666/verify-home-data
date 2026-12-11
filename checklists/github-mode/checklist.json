@@ -1,0 +1,43 @@
+{
+  "slug": "github-mode",
+  "title": "verify-home 的 GitHub 用法：第一次验收",
+  "requirementKey": "GITHUB-MODE",
+  "lede": "你能看到这张单子，说明连接已经成功。下面几项只有你能判断。",
+  "groups": [
+    {
+      "key": "connect", "title": "连接和数据", "risk": "crit", "layout": "card",
+      "items": [
+        { "key": "token", "title": "按页面上的步骤能顺利建好令牌", "fields": [
+          { "label": "动作", "text": "回想刚才创建令牌、粘贴、连接的过程。" },
+          { "label": "期望", "text": "不用问人就能做完；GitHub 页面上 Contents 已经自动选成 Read and write。", "tone": "expect" },
+          { "label": "失败给我", "text": "卡在哪一步，或者 GitHub 页面的截图（不要截到令牌）。", "tone": "fail" } ] },
+        { "key": "reload", "title": "刷新后结果还在", "fields": [
+          { "label": "动作", "text": "给任意一项点结果、写一句备注，等出现“已保存”后刷新页面。" },
+          { "label": "期望", "text": "结果和备注都还在，也不用重新粘贴令牌。", "tone": "expect" },
+          { "label": "失败给我", "text": "丢了什么，用的什么浏览器。", "tone": "fail" } ] }
+      ]
+    },
+    {
+      "key": "phone", "title": "手机和网络", "risk": "warn", "layout": "card",
+      "items": [
+        { "key": "phone", "title": "手机上能完成验收", "needsScreenshot": true, "fields": [
+          { "label": "动作", "text": "用手机打开这张单子，在这一项传一张手机截图。" },
+          { "label": "期望", "text": "几秒内能看到缩略图，按钮没有被挡住。", "tone": "expect" },
+          { "label": "失败给我", "text": "手机型号和看到的提示。", "tone": "fail" } ] },
+        { "key": "network", "title": "不开代理也能用", "fields": [
+          { "label": "动作", "text": "关掉代理，重新打开这张单子。" },
+          { "label": "期望", "text": "10 秒内能显示出来。", "tone": "expect" },
+          { "label": "失败给我", "text": "网页打不开，还是网页能开但验收单加载失败。", "tone": "fail" } ] }
+      ]
+    },
+    {
+      "key": "words", "title": "介绍", "risk": "calm", "layout": "card",
+      "items": [
+        { "key": "readme", "title": "README 能让人看懂两种用法怎么选", "path": "https://github.com/rbt666/verify-home/blob/main/README.zh-CN.md", "fields": [
+          { "label": "动作", "text": "看一遍“两种用法”的表格和新的架构图。" },
+          { "label": "期望", "text": "一眼知道自己该选哪种，图里没有看不懂的词。", "tone": "expect" },
+          { "label": "失败给我", "text": "哪句话看不懂，或者想突出什么。", "tone": "fail" } ] }
+      ]
+    }
+  ]
+}
