@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>咖啡小店</title>
+<h1>手冲咖啡壶 <span id="total">¥39</span></h1>
+<input id="code" placeholder="优惠码"><button id="apply">使用</button>
+<button id="pay">支付</button><p id="msg"></p><ul id="orders"></ul>
+<script>
+let total = 39, next = 1001;
+document.getElementById("apply").onclick = () => {
+  if (document.getElementById("code").value.trim().toUpperCase() === "SAVE10") { total -= 10; document.getElementById("total").textContent = "¥" + total; }
+};
+document.getElementById("pay").onclick = () => {
+  setTimeout(() => {
+    const li = document.createElement("li"); li.textContent = "订单 #" + (next++) + " · ¥" + total;
+    document.getElementById("orders").prepend(li); document.getElementById("msg").textContent = "付款成功";
+  }, 500);
+};
+</script></html>
