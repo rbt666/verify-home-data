@@ -1,1 +1,23 @@
-{"slug":"github-mode","submittedAt":null,"pushedAt":"2026-12-11T10:29:29Z"}
+{
+  "slug": "github-mode",
+  "title": "verify-home 的 GitHub 用法：第一次验收",
+  "submittedAt": "2026-12-12T05:09:34.952Z",
+  "counts": {
+    "pending": 0,
+    "passed": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "items": [
+    {
+      "groupKey": "phone",
+      "groupTitle": "手机和网络",
+      "risk": "warn",
+      "key": "phone",
+      "title": "手机上能完成验收",
+      "status": "failed",
+      "staleNote": false,
+      "screenshots": []
+    }
+  ]
+}
