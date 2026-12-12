@@ -1,12 +1,12 @@
 {
   "checklist": "e287980adeddb67af7ba7624",
-  "submittedAt": "2026-12-12T05:09:34.952Z",
+  "submittedAt": "2026-12-12T05:10:43.378Z",
   "results": {
     "token": {
       "status": "passed",
       "staleNote": false,
-      "version": 1,
-      "updatedAt": "2026-12-12T05:09:13.275Z",
+      "version": 2,
+      "updatedAt": "2026-12-12T05:10:17.555Z",
       "item": "dd6473d841639d27ab1071e9",
       "screenshots": []
     },
@@ -19,18 +19,18 @@
       "screenshots": []
     },
     "phone": {
-      "status": "failed",
+      "status": "passed",
       "staleNote": false,
-      "version": 1,
-      "updatedAt": "2026-12-12T05:09:20.724Z",
+      "version": 2,
+      "updatedAt": "2026-12-12T05:10:30.107Z",
       "item": "8903db01cc275d1ea3fc2407",
       "screenshots": []
     },
     "network": {
-      "status": "passed",
+      "status": "failed",
       "staleNote": false,
-      "version": 1,
-      "updatedAt": "2026-12-12T05:09:27.165Z",
+      "version": 2,
+      "updatedAt": "2026-12-12T05:10:33.541Z",
       "item": "11051a716e3dda9616a70551",
       "screenshots": []
     },
