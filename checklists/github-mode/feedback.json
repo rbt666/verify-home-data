@@ -1,7 +1,7 @@
 {
   "slug": "github-mode",
   "title": "verify-home 的 GitHub 用法：第一次验收",
-  "submittedAt": "2026-12-12T05:09:34.952Z",
+  "submittedAt": "2026-12-12T05:10:43.378Z",
   "counts": {
     "pending": 0,
     "passed": 4,
@@ -13,8 +13,8 @@
       "groupKey": "phone",
       "groupTitle": "手机和网络",
       "risk": "warn",
-      "key": "phone",
-      "title": "手机上能完成验收",
+      "key": "network",
+      "title": "不开代理也能用",
       "status": "failed",
       "staleNote": false,
       "screenshots": []
