@@ -1,0 +1,64 @@
+{
+  "checklist": "3fba89c9215e0efe4eb11ae9",
+  "submittedAt": "2026-12-12T05:19:07.623Z",
+  "results": {
+    "coupon-repeat": {
+      "status": "failed",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:19:02.144Z",
+      "item": "20f0d14445e2c4a98efd407b",
+      "screenshots": [
+        {
+          "path": "checklists/shop-coupon-pay/screenshots/2bb48752-b7c2-4bbd-aff8-35340da349b4.png",
+          "sha": "b1b21cb9cc1865a3d27a8fc1aa06c71464f8326c",
+          "contentType": "image/png"
+        }
+      ],
+      "note": "点了 3 次使用，价格从 ¥39 变成 ¥9"
+    },
+    "pay-double": {
+      "status": "failed",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:19:05.289Z",
+      "item": "6f30c0a4cfd7789e77fec3ea",
+      "screenshots": [],
+      "note": "连点一下出了两笔订单，截图同上"
+    },
+    "pay-after-paid": {
+      "status": "failed",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:19:05.619Z",
+      "item": "cd1f2422967d61688bed0664",
+      "screenshots": [],
+      "note": "能再付一次"
+    },
+    "real-payment": {
+      "status": "skipped",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:19:05.954Z",
+      "item": "bef804649fab482b6acf3c09",
+      "screenshots": [],
+      "note": "这是演示页，不接支付"
+    },
+    "bad-code": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:19:05.478Z",
+      "item": "b3ad8071834ff3b6911514f6",
+      "screenshots": []
+    },
+    "mobile-size": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:19:05.793Z",
+      "item": "d32f9e069ede346d60cbfd21",
+      "screenshots": []
+    }
+  }
+}
