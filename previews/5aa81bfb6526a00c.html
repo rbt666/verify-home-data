@@ -1,16 +1,34 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>咖啡小店</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>咖啡小店</title>
 <h1>手冲咖啡壶 <span id="total">¥39</span></h1>
 <input id="code" placeholder="优惠码"><button id="apply">使用</button>
 <button id="pay">支付</button><p id="msg"></p><ul id="orders"></ul>
 <script>
-let total = 39, next = 1001;
-document.getElementById("apply").onclick = () => {
-  if (document.getElementById("code").value.trim().toUpperCase() === "SAVE10") { total -= 10; document.getElementById("total").textContent = "¥" + total; }
+const PRICE = 39, COUPONS = { SAVE10: 10 };
+let total = PRICE, couponUsed = null, paying = false, paid = false, next = 1001;
+const $ = (id) => document.getElementById(id);
+const msg = (t) => { $("msg").textContent = t; };
+$("apply").onclick = () => {
+  if (paid) return msg("订单已支付，不能再使用优惠码");
+  const code = $("code").value.trim().toUpperCase();
+  if (couponUsed) return msg("已使用优惠码 " + couponUsed + "，不能重复使用");
+  if (!(code in COUPONS)) return msg(code ? "优惠码无效" : "请输入优惠码");
+  couponUsed = code;
+  total = Math.max(0, PRICE - COUPONS[code]);
+  $("total").textContent = "¥" + total;
+  $("code").disabled = $("apply").disabled = true;
+  msg("已优惠 ¥" + COUPONS[code]);
 };
-document.getElementById("pay").onclick = () => {
+$("pay").onclick = () => {
+  if (paying || paid) return;
+  paying = true;
+  $("pay").disabled = $("apply").disabled = $("code").disabled = true;
+  $("pay").textContent = "支付中…";
   setTimeout(() => {
     const li = document.createElement("li"); li.textContent = "订单 #" + (next++) + " · ¥" + total;
-    document.getElementById("orders").prepend(li); document.getElementById("msg").textContent = "付款成功";
+    $("orders").prepend(li);
+    paying = false; paid = true;
+    $("pay").textContent = "已支付";
+    msg("付款成功");
   }, 500);
 };
 </script></html>
