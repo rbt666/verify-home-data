@@ -1,0 +1,46 @@
+{
+  "checklist": "e287980adeddb67af7ba7624",
+  "submittedAt": "2026-12-12T05:09:34.952Z",
+  "results": {
+    "token": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:09:13.275Z",
+      "item": "dd6473d841639d27ab1071e9",
+      "screenshots": []
+    },
+    "reload": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:09:10.400Z",
+      "item": "27176859afc40f12f87ca3ac",
+      "screenshots": []
+    },
+    "phone": {
+      "status": "failed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:09:20.724Z",
+      "item": "8903db01cc275d1ea3fc2407",
+      "screenshots": []
+    },
+    "network": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:09:27.165Z",
+      "item": "11051a716e3dda9616a70551",
+      "screenshots": []
+    },
+    "readme": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:09:32.200Z",
+      "item": "d7427927cbbbe7cf53cc95ea",
+      "screenshots": []
+    }
+  }
+}
