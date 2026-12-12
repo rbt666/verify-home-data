@@ -1,0 +1,29 @@
+{
+  "checklist": "9dd852ecc8c53223530104f6",
+  "submittedAt": "2026-12-12T05:22:35.157Z",
+  "results": {
+    "login": {
+      "status": "failed",
+      "staleNote": false,
+      "version": 2,
+      "updatedAt": "2026-12-12T05:22:33.753Z",
+      "item": "6dca8c832ed401c80a7ad9e3",
+      "screenshots": [
+        {
+          "path": "checklists/e2e-1797052931274/screenshots/46186647-220c-401a-a6e0-3c98e57565d4.png",
+          "sha": "d2f3f2354daa492f17ed848b8b505c0f8b9d48ed",
+          "contentType": "image/png"
+        }
+      ],
+      "note": "登录按钮没反应"
+    },
+    "logout": {
+      "status": "passed",
+      "staleNote": false,
+      "version": 1,
+      "updatedAt": "2026-12-12T05:22:25.637Z",
+      "item": "ad73ce2136e6b1713aab9fa0",
+      "screenshots": []
+    }
+  }
+}
