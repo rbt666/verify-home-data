@@ -1,0 +1,91 @@
+{
+  "slug": "shop-coupon-pay",
+  "title": "咖啡小店：优惠码与支付",
+  "requirementKey": "优惠码+支付",
+  "lede": "项目里没有任何自动化测试，以下都需要人工确认。预览地址：https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c 。每项测试前请刷新页面。",
+  "groups": [
+    {
+      "key": "money",
+      "title": "钱和订单",
+      "risk": "crit",
+      "items": [
+        {
+          "key": "coupon-repeat",
+          "title": "优惠码只能用一次",
+          "path": "https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c",
+          "needsScreenshot": true,
+          "fields": [
+            { "label": "操作", "text": "刷新页面，输入 SAVE10，连续点「使用」5 次。" },
+            { "label": "预期", "text": "价格停在 ¥29，不会继续减到 ¥19、¥9 或负数。", "tone": "expect" },
+            { "label": "失败时提供", "text": "点了几次、最终显示的价格截图。", "tone": "fail" }
+          ]
+        },
+        {
+          "key": "pay-double",
+          "title": "连点「支付」只生成一笔订单",
+          "path": "https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c",
+          "needsScreenshot": true,
+          "fields": [
+            { "label": "操作", "text": "刷新页面，快速连点「支付」3 次（半秒内）。" },
+            { "label": "预期", "text": "订单列表只出现 1 条订单，处理中按钮应变灰不可点。", "tone": "expect" },
+            { "label": "失败时提供", "text": "订单列表截图（出现了几条订单号）。", "tone": "fail" }
+          ]
+        },
+        {
+          "key": "pay-after-paid",
+          "title": "付款成功后不能再付一次",
+          "path": "https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c",
+          "fields": [
+            { "label": "操作", "text": "刷新，点一次「支付」，看到「付款成功」后再点一次。" },
+            { "label": "预期", "text": "第二次点击被阻止或提示已支付，不会出现第二条订单。", "tone": "expect" },
+            { "label": "失败时提供", "text": "订单列表截图。", "tone": "fail" }
+          ]
+        },
+        {
+          "key": "real-payment",
+          "title": "支付是否接入了真实收款",
+          "fields": [
+            { "label": "操作", "text": "确认你是否打算让这个按钮真正收钱。当前代码只是等 0.5 秒后直接显示「付款成功」，没有调用任何支付接口，价格也只在浏览器里计算。" },
+            { "label": "预期", "text": "上线前接入了支付服务，且金额和优惠码由服务端校验；或者你确认这只是演示页。", "tone": "expect" },
+            { "label": "失败时提供", "text": "在备注里写明打算用哪家支付、是否需要我来接。", "tone": "fail" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "edge",
+      "title": "边界情况",
+      "risk": "warn",
+      "items": [
+        {
+          "key": "bad-code",
+          "title": "输错优惠码有提示",
+          "path": "https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c",
+          "fields": [
+            { "label": "操作", "text": "刷新，输入 ABC123 点「使用」；再清空输入框点「使用」。" },
+            { "label": "预期", "text": "两次都显示「优惠码无效」之类的提示，价格保持 ¥39。", "tone": "expect" },
+            { "label": "失败时提供", "text": "页面截图，说明是没有任何反应还是价格变了。", "tone": "fail" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "look",
+      "title": "手机显示",
+      "risk": "calm",
+      "items": [
+        {
+          "key": "mobile-size",
+          "title": "手机上文字和按钮大小正常",
+          "path": "https://rbt666.github.io/verify-home/#/rbt666/verify-home-data/preview/5aa81bfb6526a00c",
+          "needsScreenshot": true,
+          "fields": [
+            { "label": "操作", "text": "用手机打开预览，不缩放直接看。" },
+            { "label": "预期", "text": "标题、输入框和按钮不用放大就能看清、点准。", "tone": "expect" },
+            { "label": "失败时提供", "text": "手机截图和机型/浏览器。", "tone": "fail" }
+          ]
+        }
+      ]
+    }
+  ]
+}
